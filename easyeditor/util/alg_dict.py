@@ -1,7 +1,7 @@
-from ..models.rome import ROMEHyperParams, apply_rome_to_model
+'''from ..models.rome import ROMEHyperParams, apply_rome_to_model
 from ..models.memit import MEMITHyperParams, apply_memit_to_model
 from ..models.kn import KNHyperParams, apply_kn_to_model
-from ..models.mend import MENDHyperParams, MendRewriteExecutor, MendMultimodalRewriteExecutor, MendPerRewriteExecutor
+#from ..models.mend import MENDHyperParams, MendRewriteExecutor, MendMultimodalRewriteExecutor, MendPerRewriteExecutor
 from ..models.ft import FTHyperParams, apply_ft_to_model
 from ..models.dinm import DINMHyperParams, apply_dinm_to_model
 from ..models.serac import SERACHparams, SeracRewriteExecutor, SeracMultimodalRewriteExecutor
@@ -21,37 +21,39 @@ from ..models.core import COREHyperParams, apply_core_to_model
 from .. models.deepedit_api import DeepEditApiHyperParams, apply_deepedit_api_to_model
 from ..models.dpo import DPOHyperParams, apply_dpo_to_model
 from ..models.ultraedit import UltraEditHyperParams, UltraEditRewriteExecutor
-from ..models.simie import SimIEHyperParams, apply_simie_to_model
+from ..models.simie import SimIEHyperParams, apply_simie_to_model'''
+from ..models.mm_advedit import MMAdvEditHyperParams, apply_MMAdvEdit_to_model
 
 
 ALG_DICT = {
-    'ROME': apply_rome_to_model,
-    'MEMIT': apply_memit_to_model,
-    "FT": apply_ft_to_model,
-    "DINM": apply_dinm_to_model,
-    'KN': apply_kn_to_model,
-    'MEND': MendRewriteExecutor().apply_to_model,
-    'SERAC': SeracRewriteExecutor().apply_to_model,
-    'IKE': apply_ike_to_model,
-    'FT-Api': apply_ft_api_to_model,
-    'QLoRA': apply_qlora_to_model,
-    'LoRA': apply_lora_to_model,
-    'DPO': apply_dpo_to_model,
-    'GRACE': apply_grace_to_model,
-    'PMET': apply_pmet_to_model,
-    'MELO': apply_melo_to_model,
-    'WISE': apply_wise_to_model,
-    'R-ROME': apply_r_rome_to_model,
-    "EMMET": apply_emmet_to_model,
-    "AlphaEdit": apply_AlphaEdit_to_model,
-    "ULTRAEDIT": UltraEditRewriteExecutor().apply_to_model,
-    "CORE": apply_core_to_model,
-    "DeepEdit-Api": apply_deepedit_api_to_model,
-    "SimIE": apply_simie_to_model
+   # 'ROME': apply_rome_to_model,
+   # 'MEMIT': apply_memit_to_model,
+   # "FT": apply_ft_to_model,
+    #"DINM": apply_dinm_to_model,
+    #'KN': apply_kn_to_model,
+    #'MEND': MendRewriteExecutor().apply_to_model,
+   # 'SERAC': SeracRewriteExecutor().apply_to_model,
+  #  'IKE': apply_ike_to_model,
+    #'FT-Api': apply_ft_api_to_model,
+    #'QLoRA': apply_qlora_to_model,
+   # 'LoRA': apply_lora_to_model,
+   # 'DPO': apply_dpo_to_model,
+    #'GRACE': apply_grace_to_model,
+   # 'PMET': apply_pmet_to_model,
+    #'MELO': apply_melo_to_model,
+    #'WISE': apply_wise_to_model,
+   #'R-ROME': apply_r_rome_to_model,
+   # "EMMET": apply_emmet_to_model,
+    #"AlphaEdit": apply_AlphaEdit_to_model,
+   # "ULTRAEDIT": UltraEditRewriteExecutor().apply_to_model,
+    #"CORE": apply_core_to_model,
+   # "DeepEdit-Api": apply_deepedit_api_to_model,
+    #"SimIE": apply_simie_to_model,
+    "MMADVEDIT": apply_MMAdvEdit_to_model
 }
 
-ALG_MULTIMODAL_DICT = {
-    'MEND': MendMultimodalRewriteExecutor().apply_to_model,
+'''ALG_MULTIMODAL_DICT = {
+   # 'MEND': MendMultimodalRewriteExecutor().apply_to_model,
     'SERAC': SeracMultimodalRewriteExecutor().apply_to_model,
     'SERAC_MULTI': SeracMultimodalRewriteExecutor().apply_to_model,
     'IKE': apply_ike_to_multimodal_model,
@@ -62,7 +64,7 @@ ALG_MULTIMODAL_DICT = {
 
 PER_ALG_DICT = {
     "IKE": apply_ike_to_per_model,
-    "MEND": MendPerRewriteExecutor().apply_to_model,
+   # "MEND": MendPerRewriteExecutor().apply_to_model,
 }
 
 DS_DICT = {
@@ -80,4 +82,4 @@ PER_DS_DICT = {
 }
 Safety_DS_DICT ={
     "safeEdit": SafetyDataset
-}
+}'''

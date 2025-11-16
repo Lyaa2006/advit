@@ -1,0 +1,36 @@
+alg_name: "MMADVEDIT"
+model_name: "gpt2-xl"
+device: 0
+
+# LoRA 配置（使用你代码中的默认值）
+lf_rank: 8
+le_rank: 16
+alpha: 16.0
+
+# 层选择配置（使用你代码中的层）
+layers: [3, 4, 5, 6, 7, 8]
+rewrite_module_tmp: "transformer.h.{}.mlp.c_proj"
+layer_module_tmp: "transformer.h.{}"
+
+# 超网络配置
+ctx_dim: 768
+hidden_dim: 256
+
+# 训练配置（使用你代码中的参数）
+lr_lf: 5e-4
+lr_le: 2e-4
+lambda_loc: 1.0
+lambda_kl: 1.0
+lambda_spec: 0.5
+lambda_orth: 0.05
+
+# 训练循环
+epochs: 20
+bs_forget: 4
+bs_edit: 4
+edit_per_forget: 3
+
+# 其他参数
+mom2_dataset: "wikipedia"
+mom2_n_samples: 100000
+mom2_dtype: "float32"

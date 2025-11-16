@@ -16,6 +16,7 @@ class BatchEditor(Enum):
     ALPHAEDIT = "AlphaEdit"
     ULTRAEDIT = "ULTRAEDIT"
     CORE = "CORE"
+    MMADVEDIT = "MMADVEDIT"
 
 
     @staticmethod
@@ -33,5 +34,5 @@ class BatchEditor(Enum):
             or alg_name == BatchEditor.ULTRAEDIT.value \
             or alg_name == BatchEditor.EMMET.value \
             or alg_name == BatchEditor.ALPHAEDIT.value \
-            or alg_name == BatchEditor.CORE.value
-
+            or alg_name == BatchEditor.CORE.value \
+            or alg_name == BatchEditor.MMADVEDIT.value
